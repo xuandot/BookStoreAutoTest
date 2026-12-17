@@ -1,0 +1,13 @@
+node_modules/
+dist/
+test-results/
+.playwright/
+.features-gen/
+allure-results/
+allure-report/
+*.log
+.env
+.env.local
+.DS_Store
+*.pyc
+playwright-report/
